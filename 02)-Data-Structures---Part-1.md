@@ -12,6 +12,7 @@ C. Questions:<br/>
 
 
 [Solved Questions](https://drive.google.com/drive/folders/1TKrBMLzdTY1WeYkaxv-3YAv1gzk31SN5?usp=sharing)
+(Beginners are recommended to do these questions after finishing the course as they may not be familiar with several concepts used)
 
 
 
