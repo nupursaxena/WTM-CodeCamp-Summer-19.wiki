@@ -1,6 +1,6 @@
 Welcome to the WTM-CodeCamp-Summer-19 wiki!
 
-Here, we will be providing you with the relevant resources and tips to improve your coding skills. Every week a set of topics and links to related questions will be posted. 
+Here, we will be providing you with the relevant resources (from all over the internet) and tips to improve your coding skills. Every week a set of topics and links to related questions will be posted. 
 
 The best way known to improve your coding skills is to read solutions by other coders to the same problem after trying them yourself.  
 
