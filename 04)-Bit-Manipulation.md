@@ -1,4 +1,4 @@
-A. [Bit Manipulation](https://drive.google.com/file/d/13THSnhT5UH-gRjCDZIFzOa7Gc_lZMS1O/view?usp=sharing)<br/>
+A. PDF 1: [Bit Manipulation](https://drive.google.com/file/d/13THSnhT5UH-gRjCDZIFzOa7Gc_lZMS1O/view?usp=sharing)<br/><br/>
 B. Questions:<br/>
 1)[Question1](https://www.hackerrank.com/challenges/lonely-integer/problem)<br/>
 2)[Question2](http://codeforces.com/problemset/problem/467/B)<br/>
