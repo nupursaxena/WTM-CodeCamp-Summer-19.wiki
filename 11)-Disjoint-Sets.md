@@ -10,4 +10,4 @@
 
 [Question 4](https://leetcode.com/problems/friend-circles/) 
 
-do once you have done graphs :[Question 5]( https://leetcode.com/problems/number-of-islands/)
+[Question 5]( https://leetcode.com/problems/number-of-islands/)
